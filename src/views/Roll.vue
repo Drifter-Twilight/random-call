@@ -1,5 +1,5 @@
 <template>
-  Roll
+  <router-link to="/">home</router-link>
 </template>
 
 <script setup>

@@ -1,18 +1,16 @@
 {
-  "files": [],
-  "references": [
-    {
-      "path": "./tsconfig.node.json"
-    },
-    {
-      "path": "./tsconfig.app.json"
-    }
+  "include": [
+    "env.d.ts",
+    "src/**/*",
+    "src/**/*.vue"
   ],
   "compilerOptions": {
-    "baseUrl": ".",
     "paths": {
-      "@/*": ["./src/*"]
-    }
+      "@/*": [
+        "./src/*"
+      ],
+    },
+    "jsx": "preserve",
+    "jsxImportSource": "vue"
   }
-
 }
