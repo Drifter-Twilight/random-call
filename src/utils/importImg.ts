@@ -1,7 +1,3 @@
-export default function importImg(img: string, path?: string) {
-  if (path) {
-    return new URL(`@/assets/images/${path}/${img}`, import.meta.url).href
-  } else {
-    return new URL(`@/assets/images/${img}`, import.meta.url).href
-  }
+export default function importImg(img: string) {
+  return new URL(`../assets/images/cards/${img}.png`, import.meta.url).href
 }

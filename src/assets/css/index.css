@@ -111,5 +111,36 @@ body {
   transform: translate(-50%);
 }
 
+.primary-btn {
+  cursor: pointer;
+  padding: 1rem 2rem;
+  color: #fff;
+  transition: background-color 0.3s ease;
+}
 
+.scrollbar {
+  --sb-track-color: #232e3300;
+  --sb-thumb-color: #615da4;
+  --sb-size: 7px;
+}
 
+.scrollbar::-webkit-scrollbar {
+  width: var(--sb-size);
+}
+
+.scrollbar::-webkit-scrollbar-track {
+  background: var(--sb-track-color);
+}
+
+.scrollbar::-webkit-scrollbar-thumb {
+  background: var(--sb-thumb-color);
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 1);
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .scrollbar {
+    scrollbar-color: var(--sb-thumb-color)
+                     var(--sb-track-color);
+  }
+}

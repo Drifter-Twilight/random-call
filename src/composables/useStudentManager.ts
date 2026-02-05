@@ -1,6 +1,4 @@
 import { reactive, computed } from 'vue';
-import type { Student } from '@/types';
-
 export function useStudentManager() {
   const students = reactive<Record<string, Student>>({});
   

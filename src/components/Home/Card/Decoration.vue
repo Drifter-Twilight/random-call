@@ -90,10 +90,9 @@ const props = defineProps({
 }
 
 .sphere {
-  background-color: v-bind(props.bgColor);
-  background-image: 
-    radial-gradient(circle at 25% 25%, rgba(255, 255, 255, .95) 5%, transparent);
+  background-color: v-bind('props.bgColor');
+  background-image: radial-gradient(circle at 25% 25%, rgba(255, 255, 255, .95) 5%, transparent);
   background-repeat: no-repeat;
-  box-shadow: 3px 3px 15px -6px v-bind(props.bgColor);
+  box-shadow: 3px 3px 15px -6px v-bind('props.bgColor');
 }
 </style>

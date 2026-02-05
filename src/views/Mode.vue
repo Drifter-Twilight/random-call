@@ -1,14 +1,10 @@
 <template>
   <a-row class="h-full w-full">
     <a-col :span="24" class="h-full">
-       <TresCanvas window-size alpha :clearAlpha="0" class="z-0">
-         <ModeBackground  />
-       </TresCanvas>
-
       <div 
         ref="fileReadRef"
         @click="clickImportFile"
-        class="flex flex-center relative w-full h-full "
+        class="flex flex-center relative w-full h-full"
         :class="{ 'bg-main-500/20': isOverDropZone }">
         <icon-plus 
           v-if="!isLoading" 
@@ -52,7 +48,6 @@ import { Message, Notification, Button } from '@arco-design/web-vue';
 import { IconPlus, IconSync } from '@arco-design/web-vue/es/icon';
 import { TresCanvas } from '@tresjs/core'
 import FileModal from '@/components/File/Modal.vue';
-import ModeBackground from '@/components/Mode/Background.vue';
 
 // 组合式函数
 import { useClassRollStorage } from '@/composables/useClassRollStorage';

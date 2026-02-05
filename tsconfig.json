@@ -1,16 +1,19 @@
 {
-  "include": [
-    "env.d.ts",
-    "src/**/*",
-    "src/**/*.vue"
+  "types": [
+    "./src/types/index.d.ts",
   ],
+  "typeRoots": ["./types", "./node_modules/@types"],
+  "include": ["src", "types"],
   "compilerOptions": {
+    "isolatedModules": true,
+    "target": "es2022",
+    "module": "es2022",
     "paths": {
       "@/*": [
         "./src/*"
       ],
     },
     "jsx": "preserve",
-    "jsxImportSource": "vue"
-  }
+    "jsxImportSource": "vue",
+  },
 }
